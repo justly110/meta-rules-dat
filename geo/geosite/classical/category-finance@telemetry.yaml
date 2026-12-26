@@ -1,0 +1,3 @@
+payload:
+    - DOMAIN-SUFFIX,paypalbeacon.com
+    - DOMAIN-SUFFIX,clickstream.sberbank.ru
