@@ -1,0 +1,7 @@
+payload:
+    - DOMAIN-SUFFIX,log-upload-os.hoyoverse.com
+    - DOMAIN,sentry.ppy.sh
+    - DOMAIN-SUFFIX,insights-collector.gog.com
+    - DOMAIN-SUFFIX,analytics-sg.tiktok.com
+    - DOMAIN-SUFFIX,analytics.tiktok.com
+    - DOMAIN,disney.my.sentry.io
